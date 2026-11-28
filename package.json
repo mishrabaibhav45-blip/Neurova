@@ -1,0 +1,8 @@
+{
+  "name": "neurova-bhashini-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neurova prototype with a server-side Bhashini translation adapter",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
